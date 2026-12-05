@@ -2,7 +2,7 @@
 
 - 📫 Currently based in Seattle, WA
 - I have a B.S in Computer Science from the University of Arizona and an M.S. in Information Management from the University of Washington
-- I primarily work with Python, TypeScript, Java, and C/C++.
+- I primarily work with Python, TypeScript, Java, and C.
   
 - Previously worked at the Center for Digital Humanities, Johnson & Johnson and Siemens EDA
 
