@@ -6,9 +6,9 @@
   
 - Previously worked at the Center for Digital Humanities, Johnson & Johnson and Siemens EDA
 
-- Currently, I’m working on the leetcode grind and Jubi, a career planning platform
+- Currently, I’m working on the Leetcode grind and Jubi, a career planning platform
 
-- Interests: Distributed Systems, Back-end engineering, AI/ML
+- Interests: distributed systems, backend engineering, AI/ML
 
 - Contact me at: aklijamesamrous@gmail.com
 
